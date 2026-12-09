@@ -42,7 +42,7 @@ export const networkService = new NetworkService()
    
     ENDPOINTS_LAST_MODIFICATION : Object;
     CONTROL_POINT_RELEASE : Object;
-    DEFAULT_INTERVAL_TIME : Number;
+    DEFAULT_INTERVAL_TIME : number;
     WORKING_HOURS: object;
 
     constructor() {
