@@ -50,7 +50,7 @@ class SpinalMain {
     constructor() { 
         // const url = `${config.hubProtocol}://${config.userId}:${config.userPassword}@${config.hubHost}:${config.hubPort}/`;
         const url = `${config.hubProtocol}://${config.userId}:${config.userPassword}@${config.hubHost}/`;
-        console.log("url  => ", url);
+        console.log("url  => ", url.replace(/\/\/.*@/, '//'));
         this.connect = spinalCore.connect(url);
         // this.stopTime = constants.WORKING_HOURS.end;
         this.WORKING_HOURS = constants.WORKING_HOURS;
